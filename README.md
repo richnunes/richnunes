@@ -1,16 +1,12 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="oi, eu sou a Gilly — estudante de ADS, oceancore e código" />
-
-<br/>
-
-<img src="./assets/tamagotchi-gilly.svg" width="360" alt="Tamagotchi tubarão da Gilly" />
+<img src="./assets/banner.svg" width="100%" alt="oi, eu sou o Richard Nunes — estudante de ADS, oceancore e código. Ao lado, Gilly, o tubarão tamagotchi" />
 
 <br/>
 
 *mente no fundo do mar, mãos no teclado.* 🦈
 
-![Visitas](https://komarev.com/ghpvc/?username=romanticbat&color=4f9fb5&style=flat-square&label=VISITAS)
+![Visitas](https://komarev.com/ghpvc/?username=richnunes&color=4f9fb5&style=flat-square&label=VISITAS)
 
 </div>
 
@@ -23,7 +19,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas** na Universidade São Jud
 - 🌊 **Estudando:** Python, JavaScript, APIs REST, Git/GitHub e bancos de dados (ADS, 2º semestre)
 - 🪸 **Construindo:** projetos pessoais para colocar em prática tudo o que aprendo na faculdade
 - 🫧 **Curto:** tecnologia, games, projetos criativos, o fundo do mar e a cultura (e o idioma!) da Coreia do Sul 🇰🇷
-- 🐚 **Contato:** [seu@email.com](mailto:seu@email.com)
+- 🐚 **Contato:** [richardnunesdev@gmail.com](mailto:richardnunesdev@gmail.com)
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -66,7 +62,7 @@ Quando tiver projetos para mostrar, descomente este bloco e edite:
 
 | Projeto | O que é | Tecnologias |
 | ------- | ------- | ----------- |
-| [nome-do-repo](https://github.com/romanticbat/nome-do-repo) | Uma frase sobre o que ele faz | `React` `Node` |
+| [nome-do-repo](https://github.com/richnunes/nome-do-repo) | Uma frase sobre o que ele faz | `React` `Node` |
 
 Dica: fixar (pin) os 6 melhores repositórios no perfil também funciona muito bem.
 -->
@@ -75,8 +71,8 @@ Dica: fixar (pin) os 6 melhores repositórios no perfil também funciona muito b
 
 <div align="center">
 
-<img height="165" alt="Estatísticas do GitHub da Gilly" src="https://github-stats-extended.vercel.app/api?username=romanticbat&show_icons=true&hide_border=true&bg_color=0d1c28&title_color=9fd6df&text_color=eef8ff&icon_color=ff9e8f&ring_color=4f9fb5&border_radius=16" />
-<img height="165" alt="Linguagens mais usadas" src="https://github-stats-extended.vercel.app/api/top-langs/?username=romanticbat&layout=compact&hide_border=true&bg_color=0d1c28&title_color=9fd6df&text_color=eef8ff&border_radius=16" />
+<img height="165" alt="Estatísticas do GitHub do Richard" src="https://github-stats-extended.vercel.app/api?username=richnunes&show_icons=true&hide_border=true&bg_color=0d1c28&title_color=9fd6df&text_color=eef8ff&icon_color=ff9e8f&ring_color=4f9fb5&border_radius=16" />
+<img height="165" alt="Linguagens mais usadas" src="https://github-stats-extended.vercel.app/api/top-langs/?username=richnunes&layout=compact&hide_border=true&bg_color=0d1c28&title_color=9fd6df&text_color=eef8ff&border_radius=16" />
 
 </div>
 
@@ -86,8 +82,8 @@ Dica: fixar (pin) os 6 melhores repositórios no perfil também funciona muito b
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-0d2a3a?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:seu@email.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0d2a3a?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/romanticbat)
+[![Email](https://img.shields.io/badge/Email-0d2a3a?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:richardnunesdev@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0d2a3a?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/richnunes)
 
 <br/>
 
