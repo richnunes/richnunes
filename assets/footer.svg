@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" role="img" aria-label="valeu por mergulhar por aqui">
+<style>
+.w1{animation:flow 16s linear infinite}.w2{animation:flow 26s linear infinite reverse}
+@keyframes flow{from{transform:translateX(0)}to{transform:translateX(-600px)}}
+.b{animation:rise 8s linear infinite;opacity:0}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.7}100%{transform:translateY(-170px);opacity:0}}
+.t{font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.b{opacity:.5}}
+</style>
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f9fb5"/><stop offset="1" stop-color="#276179"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f5368"/><stop offset="1" stop-color="#0d1c28"/></linearGradient>
+<clipPath id="cl"><rect width="1200" height="200" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#cl)">
+<g class="w2"><path transform="translate(0 50)" d="M0 0 Q 225.0 -24 450.0 0 T 900.0 0 T 1350.0 0 T 1800.0 0 T 2250.0 0 T 2700.0 0 V 200 H 0 Z" fill="url(#g1)" opacity=".85"/></g>
+<g class="w1"><path transform="translate(0 78)" d="M0 0 Q 150.0 -32 300.0 0 T 600.0 0 T 900.0 0 T 1200.0 0 T 1500.0 0 T 1800.0 0 T 2100.0 0 T 2400.0 0 V 200 H 0 Z" fill="url(#g2)"/></g>
+<circle class="b" cx="763" cy="190" r="6" fill="none" stroke="#9fd6df" stroke-width="1.5" style="animation-duration:7.2s;animation-delay:-7.8s"/>
+<circle class="b" cx="301" cy="190" r="6" fill="none" stroke="#9fd6df" stroke-width="1.5" style="animation-duration:6.7s;animation-delay:-2.7s"/>
+<circle class="b" cx="1061" cy="190" r="6" fill="none" stroke="#9fd6df" stroke-width="1.5" style="animation-duration:6.2s;animation-delay:-5.3s"/>
+<circle class="b" cx="702" cy="190" r="5" fill="none" stroke="#9fd6df" stroke-width="1.5" style="animation-duration:8.8s;animation-delay:-4.8s"/>
+<circle class="b" cx="994" cy="190" r="3" fill="none" stroke="#9fd6df" stroke-width="1.5" style="animation-duration:9.4s;animation-delay:-7.6s"/>
+<circle class="b" cx="1030" cy="190" r="3" fill="none" stroke="#9fd6df" stroke-width="1.5" style="animation-duration:6.2s;animation-delay:-5.6s"/>
+<circle class="b" cx="972" cy="190" r="5" fill="none" stroke="#9fd6df" stroke-width="1.5" style="animation-duration:8.9s;animation-delay:-7.1s"/>
+<circle class="b" cx="770" cy="190" r="3" fill="none" stroke="#9fd6df" stroke-width="1.5" style="animation-duration:9.8s;animation-delay:-2.8s"/>
+<circle class="b" cx="299" cy="190" r="6" fill="none" stroke="#9fd6df" stroke-width="1.5" style="animation-duration:6.2s;animation-delay:-6.1s"/>
+
+<text class="t" x="600" y="138" text-anchor="middle" font-size="24" fill="#f6f3ee" letter-spacing="1">valeu por mergulhar por aqui</text>
+<text class="t" x="600" y="168" text-anchor="middle" font-size="14" fill="#9fd6df" letter-spacing="4">ATÉ A PRÓXIMA MARÉ</text>
+</g>
+</svg>
